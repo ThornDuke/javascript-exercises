@@ -14,7 +14,9 @@ const multiply = function (arr) {
   return arr.reduce((tot, element) => tot * element, 1);
 };
 
-const power = function () {};
+const power = function (base, exponent) {
+  return base ** exponent;
+};
 
 const factorial = function () {};
 
