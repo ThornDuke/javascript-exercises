@@ -16,7 +16,7 @@ describe('fibonacci', () => {
   test('25th fibonacci number is 75025', () => {
     expect(fibonacci(25)).toBe(75025);
   });
-  test.skip("doesn't accept 0", () => {
+  test("doesn't accept 0", () => {
     expect(fibonacci(0)).toBe('OOPS');
   });
   test.skip("doesn't accept negatives", () => {

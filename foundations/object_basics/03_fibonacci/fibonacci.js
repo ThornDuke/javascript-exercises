@@ -1,4 +1,8 @@
 const fibonacci = function (ord) {
+  if (ord <= 0 || Number.isNaN(ord)) {
+    return 'OOPS';
+  }
+
   fiboArr = [1, 1];
   for (let i = 2; i < ord; i++) {
     oldHighNum = fiboArr[fiboArr.length - 1];
