@@ -1,10 +1,10 @@
-const fibonacci = require('./fibonacci')
+const fibonacci = require('./fibonacci');
 
 describe('fibonacci', () => {
   test('4th fibonacci number is 3', () => {
     expect(fibonacci(4)).toBe(3);
   });
-  test.skip('6th fibonacci number is 8', () => {
+  test('6th fibonacci number is 8', () => {
     expect(fibonacci(6)).toBe(8);
   });
   test.skip('10th fibonacci number is 55', () => {
@@ -16,18 +16,18 @@ describe('fibonacci', () => {
   test.skip('25th fibonacci number is 75025', () => {
     expect(fibonacci(25)).toBe(75025);
   });
-  test.skip('doesn\'t accept 0', () => {
-    expect(fibonacci(0)).toBe("OOPS");
+  test.skip("doesn't accept 0", () => {
+    expect(fibonacci(0)).toBe('OOPS');
   });
-  test.skip('doesn\'t accept negatives', () => {
-    expect(fibonacci(-25)).toBe("OOPS");
+  test.skip("doesn't accept negatives", () => {
+    expect(fibonacci(-25)).toBe('OOPS');
   });
-  test.skip('doesn\'t accept NaN', () => {
-    expect(fibonacci(NaN)).toBe("OOPS");
+  test.skip("doesn't accept NaN", () => {
+    expect(fibonacci(NaN)).toBe('OOPS');
   });
-  test.skip('doesn\'t accept non-numbers types', () => {
-    expect(fibonacci("0")).toBe("OOPS");
-    expect(fibonacci([])).toBe("OOPS");
-    expect(fibonacci({})).toBe("OOPS");
+  test.skip("doesn't accept non-numbers types", () => {
+    expect(fibonacci('0')).toBe('OOPS');
+    expect(fibonacci([])).toBe('OOPS');
+    expect(fibonacci({})).toBe('OOPS');
   });
-})
+});
