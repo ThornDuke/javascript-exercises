@@ -1,5 +1,5 @@
 const fibonacci = function (ord) {
-  if (ord <= 0 || Number.isNaN(ord)) {
+  if (ord <= 0 || !Number.isInteger(ord)) {
     return 'OOPS';
   }
 

@@ -25,7 +25,7 @@ describe('fibonacci', () => {
   test("doesn't accept NaN", () => {
     expect(fibonacci(NaN)).toBe('OOPS');
   });
-  test.skip("doesn't accept non-numbers types", () => {
+  test("doesn't accept non-numbers types", () => {
     expect(fibonacci('0')).toBe('OOPS');
     expect(fibonacci([])).toBe('OOPS');
     expect(fibonacci({})).toBe('OOPS');
