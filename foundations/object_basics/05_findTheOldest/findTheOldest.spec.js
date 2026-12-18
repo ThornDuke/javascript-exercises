@@ -17,7 +17,7 @@ describe('findTheOldest', () => {
     ];
     expect(findTheOldest(people).name).toBe('Ray');
   });
-  test.skip('finds the oldest person if yearOfDeath field is undefined for the oldest person', () => {
+  test('finds the oldest person if yearOfDeath field is undefined for the oldest person', () => {
     const people = [
       { name: 'Carly', yearOfBirth: 1066 },
       { name: 'Ray', yearOfBirth: 1962, yearOfDeath: 2011 },

@@ -1,14 +1,14 @@
 const findTheOldest = function (peopleArr) {
-  let maxAge = peopleArr.reduce((oldest, current) => {
+  let oldest = { age: 0 };
+  for (person of peopleArr) {
     let lastDate =
-      'yearOfDeath' in current ? current.yearOfDeath : new Date().getFullYear();
-    const currentAge = lastDate - current.yearOfBirth;
-    oldest = oldest > currentAge ? oldest : currentAge;
-    return oldest;
-  }, 0);
-  let oldest = peopleArr.find(
-    (person) => person.yearOfDeath - person.yearOfBirth === maxAge,
-  );
+      'yearOfDeath' in person ? person.yearOfDeath : new Date().getFullYear();
+    let age = lastDate - person.yearOfBirth;
+    if (age > oldest.age) {
+      oldest.name = person.name;
+      oldest.age = age;
+    }
+  }
   return oldest;
 };
 
