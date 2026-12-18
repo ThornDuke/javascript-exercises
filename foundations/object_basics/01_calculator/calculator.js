@@ -10,7 +10,9 @@ const sum = function (arr) {
   return arr.reduce((total, element) => total + element, 0);
 };
 
-const multiply = function () {};
+const multiply = function (arr) {
+  return arr.reduce((tot, element) => tot * element, 1);
+};
 
 const power = function () {};
 
