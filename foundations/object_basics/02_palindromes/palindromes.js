@@ -1,5 +1,5 @@
 const palindromes = function (str) {
-  const chars = 'abcdefghijklmnopqrstuvwxyz'.split('');
+  const chars = 'abcdefghijklmnopqrstuvwxyz0123456789'.split('');
   sanitizedStr = str
     .toLowerCase()
     .split('')
